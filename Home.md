@@ -1,1 +1,1 @@
-#HOME
+* [Training.json Specifications](https://github.com/apprenticelearner/AL_HTML/wiki/Training.json-Specifications)
