@@ -96,8 +96,7 @@ Finally, the problem level parameters specify the HTML files for the tutor inter
  {
 
   "agent_name":"Control",
-  "agent_type":"WhereWhenHowNoFoa",
-  "output_dir":"out/myAgent1",
+  "agent_type":"ModularAgent",
   "problem_set" : [
 
    {"README" : "If you want to explictly name the HTML each time that's fine too.",
