@@ -1,5 +1,7 @@
 # Training.json Specifications
 
+A Training.json file specifies a set of Apprentice Learner agents and the problems they will do. This configuration file can be fed into train.py in order to batch train a set of agents. 
+
 ```json
 
 {
